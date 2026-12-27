@@ -4,6 +4,9 @@ syntax on
 "colorscheme catppuccin
 colorscheme default
 
+set ruler
+set laststatus=2
+
 set directory=$HOME/.vim/swap//
 set backupdir=$HOME/.vim/backup//
 set undodir=$HOME/.vim/undo//
